@@ -1,0 +1,26 @@
+# Keil MDK-ARM build artifacts
+MDK-ARM/STMCubeMX/*.o
+MDK-ARM/STMCubeMX/*.d
+MDK-ARM/STMCubeMX/*.crf
+MDK-ARM/STMCubeMX/*.dep
+MDK-ARM/STMCubeMX/*.htm
+MDK-ARM/STMCubeMX/*.lnp
+MDK-ARM/STMCubeMX/*.axf
+MDK-ARM/STMCubeMX/*.hex
+MDK-ARM/STMCubeMX/*.map
+MDK-ARM/STMCubeMX/*.sct
+MDK-ARM/STMCubeMX/*.Bak
+MDK-ARM/STMCubeMX/*.iex
+MDK-ARM/*.lst
+MDK-ARM/DebugConfig/
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
